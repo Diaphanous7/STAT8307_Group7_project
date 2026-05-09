@@ -1,0 +1,56 @@
+{
+  "module_name": "M2",
+  "model_name": "distilbert_lora",
+  "dataset_name": "fever_oracle_binary",
+  "base_model_name": "distilbert-base-uncased",
+  "input_format": "tokenizer(claim, evidence_text)",
+  "label_mapping": {
+    "SUPPORTS": 0,
+    "REFUTES": 1
+  },
+  "max_length": 256,
+  "num_epochs": 3,
+  "train_batch_size": 16,
+  "eval_batch_size": 32,
+  "learning_rate": 0.0004,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "train_file": "C:\\Users\\User01\\Dropbox\\8307_v3\\data\\fever\\processed\\oracle_binary\\train.jsonl",
+  "val_file": "C:\\Users\\User01\\Dropbox\\8307_v3\\data\\fever\\processed\\oracle_binary\\val.jsonl",
+  "test_file": "C:\\Users\\User01\\Dropbox\\8307_v3\\data\\fever\\processed\\oracle_binary\\test.jsonl",
+  "output_dir": "C:\\Users\\User01\\Dropbox\\8307_v3\\outputs\\M2\\distilbert_lora",
+  "runtime_info": {
+    "device_used": "cuda",
+    "torch_cuda_available": true,
+    "torch_mps_available": false,
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.10.20",
+    "torch_version": "2.11.0+cu128",
+    "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU"
+  },
+  "cost_info": {
+    "device_used": "cuda",
+    "torch_cuda_available": true,
+    "torch_mps_available": false,
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.10.20",
+    "torch_version": "2.11.0+cu128",
+    "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "training_time_sec": 849.200790300034,
+    "validation_inference_time_sec": 5.333670299965888,
+    "test_inference_time_sec": 5.335869699949399,
+    "total_params": 67694596,
+    "trainable_params": 739586,
+    "trainable_param_ratio": 0.010925332946813067,
+    "vocab_size": null,
+    "num_features": null,
+    "model_parameter_count": 67694596
+  },
+  "lora_r": 8,
+  "lora_alpha": 32,
+  "lora_dropout": 0.1,
+  "lora_target_modules": [
+    "q_lin",
+    "v_lin"
+  ]
+}

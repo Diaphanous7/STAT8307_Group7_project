@@ -1,0 +1,55 @@
+# System / cache
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Large raw / processed data
+data/fever/wiki-pages/
+data/fever/raw/
+data/fever/processed/faiss_index/
+data/fever/processed/*.csv
+data/fever/processed/*.jsonl
+data/fever/*.jsonl
+
+# Model checkpoints and saved models
+checkpoints/
+models/
+model/
+saved_models/
+outputs/**/checkpoint-*/
+outputs/**/pytorch_model.bin
+outputs/**/*.safetensors
+outputs/**/*.pt
+outputs/**/*.pth
+outputs/**/*.ckpt
+
+# Large binary / archive files
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+*.pkl
+*.joblib
+*.npy
+*.faiss
+
+# Optional: ignore large prediction files
+outputs/**/*test_predictions.jsonl
+outputs/**/*wrong_examples_all.jsonl
+
+# Large FEVER oracle data
+data/fever/processed/oracle_binary/*.jsonl

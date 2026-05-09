@@ -1,0 +1,39 @@
+{
+  "module_name": "M1",
+  "model_name": "tfidf_logreg",
+  "dataset_name": "fever_oracle_binary",
+  "input_format": "[CLAIM] claim [EVIDENCE] evidence_text",
+  "label_mapping": {
+    "SUPPORTS": 0,
+    "REFUTES": 1
+  },
+  "ngram_max": 2,
+  "min_df": 2,
+  "max_features": 50000,
+  "C": 4.0,
+  "seed": 42,
+  "train_file": "/Users/guyumeng/Dropbox/8307_v3/data/fever/processed/oracle_binary/train.jsonl",
+  "val_file": "/Users/guyumeng/Dropbox/8307_v3/data/fever/processed/oracle_binary/val.jsonl",
+  "test_file": "/Users/guyumeng/Dropbox/8307_v3/data/fever/processed/oracle_binary/test.jsonl",
+  "output_dir": "/Users/guyumeng/Dropbox/8307_v3/outputs/M1/tfidf_logreg",
+  "runtime_info": {
+    "device_used": "cpu",
+    "torch_cuda_available": false,
+    "torch_mps_available": true,
+    "platform": "macOS-15.7.3-arm64-arm-64bit",
+    "python_version": "3.10.20"
+  },
+  "cost_info": {
+    "device_used": "cpu",
+    "torch_cuda_available": false,
+    "torch_mps_available": true,
+    "platform": "macOS-15.7.3-arm64-arm-64bit",
+    "python_version": "3.10.20",
+    "training_time_sec": 8.625497707980685,
+    "validation_inference_time_sec": 0.2423013749648817,
+    "test_inference_time_sec": 0.25037699996028095,
+    "vocab_size": 50000,
+    "num_features": 50000,
+    "model_parameter_count": 50001
+  }
+}

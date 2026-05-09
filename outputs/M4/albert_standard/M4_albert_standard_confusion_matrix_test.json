@@ -1,0 +1,20 @@
+{
+  "label_order": [
+    "SUPPORTS",
+    "REFUTES"
+  ],
+  "matrix": [
+    [
+      6025,
+      221
+    ],
+    [
+      607,
+      5329
+    ]
+  ],
+  "supports_as_supports": 6025,
+  "supports_as_refutes": 221,
+  "refutes_as_supports": 607,
+  "refutes_as_refutes": 5329
+}

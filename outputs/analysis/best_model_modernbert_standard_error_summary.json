@@ -1,0 +1,41 @@
+{
+  "model_module": "M3",
+  "model_name": "modernbert_standard",
+  "model_label": "M3_modernbert_standard",
+  "num_examples": 12182,
+  "num_correct": 11570,
+  "num_wrong": 612,
+  "accuracy_from_predictions": 0.9497619438515843,
+  "confusion_matrix_label_order": [
+    "SUPPORTS",
+    "REFUTES"
+  ],
+  "confusion_matrix": [
+    [
+      6066,
+      180
+    ],
+    [
+      432,
+      5504
+    ]
+  ],
+  "supports_as_supports": 6066,
+  "supports_as_refutes": 180,
+  "refutes_as_supports": 432,
+  "refutes_as_refutes": 5504,
+  "supports_to_refutes": 180,
+  "refutes_to_supports": 432,
+  "main_error_direction": "REFUTES_TO_SUPPORTS",
+  "mean_confidence_correct": 0.9896534495036357,
+  "median_confidence_correct": 0.9990072846412659,
+  "mean_confidence_wrong": 0.9342229395520454,
+  "median_confidence_wrong": 0.9774461388587952,
+  "max_confidence_wrong": 0.9999533891677856,
+  "tokenizer_status": "loaded_from_answerdotai/ModernBERT-base",
+  "max_length": 512,
+  "mean_pair_token_len_correct": 58.75436473638721,
+  "mean_pair_token_len_wrong": 61.54248366013072,
+  "truncation_rate_correct": 0.0002592912705272256,
+  "truncation_rate_wrong": 0.0
+}
